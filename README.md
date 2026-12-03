@@ -20,3 +20,10 @@
 
 ## Giới hạn khoa học
 Màu tham chiếu trong app.js là màu minh họa theo mô tả, chưa được hiệu chuẩn. Ngưỡng Delta E cũng chỉ là ngưỡng kỹ thuật để nguyên mẫu hoạt động, không phải ngưỡng phát hiện thịt hỏng. Muốn kết luận có cơ sở cần đối chiếu màu với kết quả kiểm nghiệm độc lập trên mẫu thịt heo nạc. Không dùng nguyên mẫu này để xác nhận an toàn thực phẩm.
+
+
+## Cập nhật bộ màu thử nghiệm
+- Có 16 màu tham chiếu chia thành 3 nhóm theo thang màu FreshTag.
+- Ngưỡng Delta E 1976 tối đa hiện đặt ở 20 để thử giao diện; cần hiệu chuẩn bằng ảnh tag thật và kết quả kiểm nghiệm trước khi dùng trong nghiên cứu.
+- Có 6 nút màu mô phỏng để kiểm tra logic Mức 1, 2, 3. Các nút mô phỏng không phải phép đo thực nghiệm.
+- Khi tải ảnh, hãy cắt ảnh để tag chiếm phần lớn khung hình; thuật toán lấy mẫu vùng trung tâm ảnh.
